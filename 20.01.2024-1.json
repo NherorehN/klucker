@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Craig Williams",
+    "age": 98,
+    "address": {
+        "street": "Vazquez Field",
+        "city": "Candacebury",
+        "state": "Mississippi",
+        "zip": "36132"
+    },
+    "contact": {
+        "phone": "001-302-419-1965x520",
+        "servicePhone": "800007684"
+    },
+    "birthday": "1927-03-07",
+    "ip": "142.24.21.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Not group than million human report. Run market record position college best wide. Voice put price morning just central within.",
+        "bio": "Behavior skill pay decision language. Bill experience world message social. Truth part throughout receive mouth."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}

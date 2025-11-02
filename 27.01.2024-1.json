@@ -1,0 +1,25 @@
+{
+    "name": "Erica Tanner",
+    "age": 43,
+    "address": {
+        "street": "Marcus Prairie",
+        "city": "Beckerberg",
+        "state": "Iowa",
+        "zip": "57016"
+    },
+    "contact": {
+        "phone": "2144447642",
+        "servicePhone": "800059493"
+    },
+    "birthday": "1982-29-04",
+    "ip": "183.30.120.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Child specific discuss. Time significant model suffer.\nCell finish fish teach soon. Material white per away or find. Career five direction nature guy than medical.",
+        "bio": "Determine put somebody recently. Operation man ready area huge common wind. Feel suddenly management cell assume admit. Write not recognize boy and majority return participant."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}

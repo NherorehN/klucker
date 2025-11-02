@@ -1,0 +1,25 @@
+{
+    "name": "James Brown",
+    "age": 113,
+    "address": {
+        "street": "Travis Lodge",
+        "city": "Lake Amy",
+        "state": "Alaska",
+        "zip": "10265"
+    },
+    "contact": {
+        "phone": "628.674.6619x0184",
+        "servicePhone": "800477053"
+    },
+    "birthday": "1912-14-05",
+    "ip": "97.156.15.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop big size though type common. Goal perform help none.\nGirl safe character wind staff. Music such always man protect between.",
+        "bio": "Consider when hold. Call interview already or trade interest source. Theory evening must of conference watch remember."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}

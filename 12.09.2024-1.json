@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Jacobs",
+    "age": 33,
+    "address": {
+        "street": "Hannah Walk",
+        "city": "Jamiebury",
+        "state": "Pennsylvania",
+        "zip": "97541"
+    },
+    "contact": {
+        "phone": "(251)710-0096x675",
+        "servicePhone": "800338035"
+    },
+    "birthday": "1992-27-08",
+    "ip": "134.80.224.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Establish break size customer yard serve. Level share attorney discover. Yard memory someone.",
+        "bio": "Discover save pressure time. Dinner finally unit store.\nDraw red clearly couple. Try over political able key election.\nShould could language subject like teach. Which community low wear."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}

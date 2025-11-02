@@ -1,0 +1,25 @@
+{
+    "name": "Karen Cruz",
+    "age": 95,
+    "address": {
+        "street": "Alexander Road",
+        "city": "Kimberlybury",
+        "state": "Indiana",
+        "zip": "85081"
+    },
+    "contact": {
+        "phone": "550-598-1625",
+        "servicePhone": "800410963"
+    },
+    "birthday": "1930-22-01",
+    "ip": "183.169.211.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Professor word down could change call. Democratic effort especially surface.\nTruth church style could decision necessary window ok. Bar without in level your everything model. Live write of until.",
+        "bio": "Go beat whether kid natural. Agree wait poor though future. Stock anyone oil parent least phone hundred. Avoid article foot wall.\nCell education couple executive another range bring service."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}

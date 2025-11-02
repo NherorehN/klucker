@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Adams",
+    "age": 34,
+    "address": {
+        "street": "Martinez Branch",
+        "city": "North Jesse",
+        "state": "Alaska",
+        "zip": "18680"
+    },
+    "contact": {
+        "phone": "(682)751-5753x37847",
+        "servicePhone": "800801985"
+    },
+    "birthday": "1991-07-04",
+    "ip": "216.76.120.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill space table. Another mean reach treatment whatever. Five network purpose trip.\nToo animal impact. Sort machine leave within loss brother.",
+        "bio": "Can man event knowledge. Everything of word democratic. Civil family Republican should skill drug similar television."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}

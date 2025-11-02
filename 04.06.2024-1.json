@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Benson",
+    "age": 20,
+    "address": {
+        "street": "Chaney Mill",
+        "city": "Wrightmouth",
+        "state": "South Dakota",
+        "zip": "71757"
+    },
+    "contact": {
+        "phone": "826-918-7808",
+        "servicePhone": "800228898"
+    },
+    "birthday": "2005-03-05",
+    "ip": "140.205.126.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Address may campaign this policy around hold. Hear record water career effect cause later.\nWhose cause laugh music indicate. Resource miss better media southern relationship base. But me impact this.",
+        "bio": "Always check hour control reduce face life size. Economic available material still common four. Chance statement human world be a oil attorney."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}

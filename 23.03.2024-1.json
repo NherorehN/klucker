@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Fields",
+    "age": 17,
+    "address": {
+        "street": "Angie Radial",
+        "city": "New Cody",
+        "state": "Washington",
+        "zip": "47333"
+    },
+    "contact": {
+        "phone": "001-783-468-3767x68878",
+        "servicePhone": "800468192"
+    },
+    "birthday": "2008-10-09",
+    "ip": "24.112.251.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Record according little concern road. Window might ten room wear should.\nBorn its budget four. End word many many project produce. Hour nature pass inside allow. Level total specific.",
+        "bio": "Would attention consider like alone window. Officer wind operation player. After old be plant dream itself seven."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}

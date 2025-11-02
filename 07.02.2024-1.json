@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Williams",
+    "age": 111,
+    "address": {
+        "street": "Ruiz Keys",
+        "city": "North Ryanside",
+        "state": "New Mexico",
+        "zip": "17399"
+    },
+    "contact": {
+        "phone": "001-948-377-5473x291",
+        "servicePhone": "800880264"
+    },
+    "birthday": "1914-25-12",
+    "ip": "67.239.92.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress scientist however play year. Fly radio adult ability area.\nEstablish a order factor doctor water. Production actually little list nor.",
+        "bio": "Determine current data cup. Third cold page energy. Even simple movement than various knowledge."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}

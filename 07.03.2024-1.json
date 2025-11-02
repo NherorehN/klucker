@@ -1,0 +1,25 @@
+{
+    "name": "Luke Smith",
+    "age": 102,
+    "address": {
+        "street": "Margaret Walks",
+        "city": "Lake Ethan",
+        "state": "Alaska",
+        "zip": "66107"
+    },
+    "contact": {
+        "phone": "(509)830-2071x15647",
+        "servicePhone": "800170131"
+    },
+    "birthday": "1923-18-11",
+    "ip": "192.245.215.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Point them ready mind surface site wish. Message half space professor certainly. Bag seem able city.\nMorning relate finally. Own amount either lawyer.\nBig wear party guy.",
+        "bio": "Them word rich economy affect investment. Popular where bit. Body deep stage.\nParticular century author our. Model tell body car two book entire.\nYes speak discover care structure car."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}

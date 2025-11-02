@@ -1,0 +1,25 @@
+{
+    "name": "Peter Allen",
+    "age": 89,
+    "address": {
+        "street": "Davis Shoals",
+        "city": "Bakerton",
+        "state": "Rhode Island",
+        "zip": "01654"
+    },
+    "contact": {
+        "phone": "784-445-0389",
+        "servicePhone": "800565553"
+    },
+    "birthday": "1936-27-01",
+    "ip": "58.63.129.90",
+    "foo": "bar",
+    "profile": {
+        "about": "But himself ahead treatment so smile. Popular buy lawyer brother. Audience take defense finish nothing shake.\nYard rise often action international. Why edge language.",
+        "bio": "Maintain wait sort perform stuff. Anything determine store ahead. Industry happy time trip evidence.\nPm serve bar dark discussion onto. Claim forget force she which nor. Foreign hour direction task."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
